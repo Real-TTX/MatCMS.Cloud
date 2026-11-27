@@ -42,7 +42,7 @@ public class IndexModel : PageModel
         LocalCount = await _db.Instances.CountAsync(i => i.Hosting == InstanceHosting.Local);
     }
 
-    public async Task<IActionResult> OnPostGeneralAsync(string? cloudName, string? canonicalUrl, string? backupQuotaGb)
+    public async Task<IActionResult> OnPostGeneralAsync(string? cloudName, string? canonicalUrl)
     {
         await _cloud.SaveAsync(new Dictionary<string, string?>
         {
