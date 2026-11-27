@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Runtime data (SQLite DB, data-protection keys)
+appdata/
+*.db
+*.db-shm
+*.db-wal
+
+# IDE / OS
+.vs/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
+
+# Secrets and local overrides (the repository is public)
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+appsettings.*.local.json
+.claude/settings.local.json
